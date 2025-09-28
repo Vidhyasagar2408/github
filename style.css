@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+h3{
+    text-align: center;
+
+}
+
+h4{
+    background-color: white;
+    text-align: center;
+    align-items: center;
+    padding: 3px 3px;
+    
+}
+
+div{
+    background-color: #1e2a38;
+    color: white;
+    text-align: center;
+    background-size: contain;
+    padding: 50px 50px;
+    margin: auto;
+}
+
+#about{
+    background-color: whitesmoke;
+    color: black;
+    text-align: center;
+    padding: 40px 20px;
+    width: 70%;
+    }
+
+p{
+    font-size: 15px;
+    text-align: center;
+}
+
+#education{
+    background-color: lightskyblue;
+    color: black;
+    text-align: center;
+    align-items: center;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px 200px;
+}
+
+
+#skill{
+    background-color: rgb(168, 230, 45);
+    color: black;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px 200px;
+}
+
+
+#project{
+    background-color: #E0B0FF;
+    color: black;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px 200px;
+
+}
+
+#contact{
+    background-color: lightgreen;
+    color: black;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px 200px;
+
+}
+
+footer {
+    background-color: #1e2a38;
+    color: white;
+    text-align: center;
+    padding: 50px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    height: 100px;
+}
